@@ -1,36 +1,112 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Landing Page SaaS Template
 
-## Getting Started
+Um template moderno e profissional de landing page para SaaS, totalmente em português brasileiro, ideal para vendas de websites e templates.
 
-First, run the development server:
+## ✨ Características
+
+- **🎨 Design Moderno** - Interface limpa e profissional com gradientes azul-roxo
+- **🇧🇷 Totalmente em PT-BR** - Conteúdo e textos adaptados para o mercado brasileiro
+- **📱 Responsivo** - Funciona perfeitamente em desktop, tablet e mobile
+- **🌙 Dark Mode** - Suporte completo a modo escuro
+- **⚡ Performance** - Otimizado com Next.js 15 e Tailwind CSS v4
+- **🎯 SEO Ready** - Metadata otimizada para busca
+
+## 🛠 Stack Tecnológica
+
+- **Next.js 15** - Framework React com App Router
+- **TypeScript** - Type safety e melhor DX
+- **Tailwind CSS v4** - Styling moderno e responsivo
+- **Componentes Modulares** - Fácil customização e manutenção
+
+## 📋 Seções Incluídas
+
+1. **🧭 Navbar** - Navegação responsiva com menu mobile
+2. **🚀 Hero** - Seção principal com CTA e estatísticas
+3. **⚡ Features** - 6 recursos principais com ícones
+4. **💰 Pricing** - 3 planos com preços em reais (R$)
+5. **💬 Testimonials** - Depoimentos de usuários
+6. **🎯 CTA** - Call-to-action final
+7. **📄 Footer** - Links organizados e newsletter
+
+## 🚀 Como Usar
+
+### Instalação
 
 ```bash
+# Clone o repositório
+git clone [url-do-repositorio]
+
+# Instale as dependências
+npm install
+
+# Execute o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Customização
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Cores**: Edite os gradientes em `globals.css`
+2. **Conteúdo**: Modifique os textos nos componentes
+3. **Preços**: Ajuste os valores em `Pricing.tsx`
+4. **Features**: Adicione/remova recursos em `Features.tsx`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 💰 Estrutura de Preços
 
-## Learn More
+- **Iniciante**: Grátis (para sempre)
+- **Profissional**: R$ 79/mês (teste grátis de 14 dias)
+- **Empresarial**: R$ 199/mês
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 Personalização Rápida
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Alterar Cores
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```css
+/* Em globals.css */
+:root {
+  --primary: #3b82f6; /* Azul */
+  --secondary: #8b5cf6; /* Roxo */
+}
+```
 
-## Deploy on Vercel
+### Alterar Conteúdo
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Hero**: `src/components/Hero.tsx`
+- **Features**: `src/components/Features.tsx`
+- **Pricing**: `src/components/Pricing.tsx`
+- **Testimonials**: `src/components/Testimonials.tsx`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📦 Deploy
+
+### Vercel (Recomendado)
+
+```bash
+npm run build
+# Deploy automático no Vercel
+```
+
+### Netlify
+
+```bash
+npm run build
+# Upload da pasta 'out' para Netlify
+```
+
+## 🎯 Ideal Para
+
+- **Agências de Marketing Digital**
+- **Desenvolvedores Freelancers**
+- **Startups de SaaS**
+- **Consultores de Produtividade**
+- **Vendas de Templates**
+
+## 📄 Licença
+
+Este template é livre para uso comercial e pessoal.
+
+## 🤝 Suporte
+
+Para dúvidas ou sugestões, abra uma issue no repositório.
+
+---
+
+**Desenvolvido com ❤️ para o mercado brasileiro**
