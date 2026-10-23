@@ -208,6 +208,14 @@ export default function Footer() {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-slate-400 text-sm mb-4 md:mb-0">
               © {currentYear} FlowSync. Todos os direitos reservados.
+              <a
+                href="https://www.webluma.dev/"
+                className="ml-2 hover:text-white transition-colors"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Desenvolvido por Webluma
+              </a>
             </div>
             <div className="flex flex-wrap items-center gap-6 text-sm text-slate-400">
               <a href="#" className="hover:text-white transition-colors">
